@@ -1,0 +1,125 @@
+{
+  "categories": ["Clásicas", "Bebés", "Amigurumi", "Moños", "Hilos", "Accesorios"],
+  "products": [
+    {
+      "id": 1,
+      "nombre": "Silvia Clásica",
+      "categoria": "Clásicas",
+      "unidad": 6.5,
+      "paquete": 32.0,
+      "imagen": "assets/img/silvia.png",
+      "descripcion": "Hilado acrílico clásico de tacto suave, ideal para prendas de uso diario, chalinas y gorros. Rinde de forma pareja y mantiene el color lavado tras lavado.",
+      "recomendaciones": "Aguja recomendada 4-5 mm. Perfecta para tejido a palitos y crochet de punto medio.",
+      "stock": 48,
+      "destacado": true
+    },
+    {
+      "id": 2,
+      "nombre": "Noreli Casino",
+      "categoria": "Clásicas",
+      "unidad": 6.0,
+      "paquete": 28.0,
+      "imagen": "assets/img/noreli.png",
+      "descripcion": "Lana versátil de gran rendimiento con brillo sutil. Excelente para prendas estructuradas y proyectos de temporada.",
+      "recomendaciones": "Aguja 4 mm. Combina muy bien con puntos de trenza y ochos.",
+      "stock": 60,
+      "destacado": true
+    },
+    {
+      "id": 3,
+      "nombre": "Perlita Dominó",
+      "categoria": "Clásicas",
+      "unidad": 6.0,
+      "paquete": 28.0,
+      "imagen": "assets/img/perlita.png",
+      "descripcion": "Hilado con textura perlada y caída elegante. Aporta un acabado premium a prendas y accesorios.",
+      "recomendaciones": "Aguja 4-4.5 mm. Ideal para bufandas y cuellos de vestir.",
+      "stock": 35,
+      "destacado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Coquetita",
+      "categoria": "Bebés",
+      "unidad": 6.5,
+      "paquete": 32.0,
+      "imagen": "assets/img/silvia.png",
+      "descripcion": "Hilado ultra suave e hipoalergénico pensado para la piel delicada de los bebés. Colores tiernos y pastel.",
+      "recomendaciones": "Aguja 3.5-4 mm. Perfecta para chompas, escarpines y mantitas.",
+      "stock": 40,
+      "destacado": false
+    },
+    {
+      "id": 5,
+      "nombre": "Super Bebé",
+      "categoria": "Bebés",
+      "unidad": 6.5,
+      "paquete": 30.0,
+      "imagen": "assets/img/perlita.png",
+      "descripcion": "Lana suave y resistente, fácil de lavar, ideal para ajuares y prendas de recién nacido.",
+      "recomendaciones": "Aguja 4 mm. Recomendada para conjuntos completos de bebé.",
+      "stock": 52,
+      "destacado": false
+    },
+    {
+      "id": 6,
+      "nombre": "Wawita",
+      "categoria": "Bebés",
+      "unidad": 6.5,
+      "paquete": 32.0,
+      "imagen": "assets/img/noreli.png",
+      "descripcion": "Hilado tierno de fibra fina con excelente definición de punto para prendas de bebé.",
+      "recomendaciones": "Aguja 3.5 mm. Ideal para gorritos y zapatitos.",
+      "stock": 28,
+      "destacado": false
+    },
+    {
+      "id": 7,
+      "nombre": "Super Nene",
+      "categoria": "Bebés",
+      "unidad": 6.5,
+      "paquete": 32.0,
+      "imagen": "assets/img/rayito.png",
+      "descripcion": "Lana suave y duradera con gran variedad de colores para niños activos.",
+      "recomendaciones": "Aguja 4 mm. Perfecta para chompas y chalecos infantiles.",
+      "stock": 33,
+      "destacado": false
+    },
+    {
+      "id": 8,
+      "nombre": "Silvia Amigurumi",
+      "categoria": "Amigurumi",
+      "unidad": 7.5,
+      "paquete": 35.0,
+      "imagen": "assets/img/silvia.png",
+      "descripcion": "Hilado compacto de algodón pensado para amigurumi: puntos firmes sin que se vea el relleno.",
+      "recomendaciones": "Crochet 2.5-3 mm. Ideal para muñecos y figuras con detalle.",
+      "stock": 70,
+      "destacado": true
+    },
+    {
+      "id": 9,
+      "nombre": "Rayito Amigurumi",
+      "categoria": "Amigurumi",
+      "unidad": 7.0,
+      "paquete": 32.0,
+      "imagen": "assets/img/rayito.png",
+      "descripcion": "Algodón mercerizado con brillo suave, perfecto para amigurumi y apliques.",
+      "recomendaciones": "Crochet 3 mm. Excelente definición de puntos.",
+      "stock": 45,
+      "destacado": false
+    },
+    {
+      "id": 10,
+      "nombre": "Silvia Rox",
+      "categoria": "Hilos",
+      "unidad": 6.5,
+      "paquete": 32.0,
+      "imagen": "assets/img/perlita.png",
+      "descripcion": "Hilo fino y resistente para detalles, bordes y proyectos de precisión.",
+      "recomendaciones": "Crochet 2-2.5 mm. Ideal para puntillas y terminaciones.",
+      "stock": 55,
+      "destacado": false
+    }
+  ]
+}

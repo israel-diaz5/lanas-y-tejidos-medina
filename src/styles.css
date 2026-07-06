@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rosa: #d7a6a6;
+  --verde: #9fb0a3;
+  --crema: #faf7f2;
+  --gris: #6f6f6f;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--crema);
+  color: #3f3a3a;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-rosa-400 text-white shadow-soft hover:bg-rosa-500 active:scale-[.98];
+  }
+  .btn-secondary {
+    @apply btn bg-verde-400 text-white hover:bg-verde-500 active:scale-[.98];
+  }
+  .btn-outline {
+    @apply btn border border-rosa-300 bg-white text-rosa-600 hover:bg-rosa-50;
+  }
+  .btn-ghost {
+    @apply btn text-grisTexto hover:bg-black/5;
+  }
+  .field {
+    @apply w-full rounded-xl border border-verde-200 bg-white px-4 py-2.5 text-sm text-gray-700 outline-none transition focus:border-rosa-300 focus:ring-2 focus:ring-rosa-200;
+  }
+  .label {
+    @apply mb-1 block text-sm font-medium text-verde-700;
+  }
+  .card-surface {
+    @apply rounded-2xl bg-white shadow-card;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold;
+  }
+  .skeleton {
+    @apply relative overflow-hidden rounded-xl bg-verde-100;
+    background-image: linear-gradient(90deg, #e6ebe7 0px, #f4f6f4 200px, #e6ebe7 400px);
+    background-size: 800px 100%;
+    @apply animate-shimmer;
+  }
+}
+
+/* Custom scrollbar for cart drawer */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #cdd7cf;
+  border-radius: 999px;
+}
