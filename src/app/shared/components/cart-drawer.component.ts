@@ -112,11 +112,15 @@ export class CartDrawerComponent {
     };
     const user = this.auth.user();
     const url = this.orders.buildWhatsAppUrl(this.cart.items(), totals, user ? { name: user.name, email: user.email } : undefined);
-    await this.orders.createOrder('whatsapp', this.cart.items(), totals, {
-      userId: user?.id,
-      name: user?.name ?? 'Invitado',
-      email: user?.email,
-    });
+    try {
+      await this.orders.createOrder('whatsapp', this.cart.items(), totals, {
+        userId: user?.id,
+        name: user?.name ?? 'Invitado',
+        email: user?.email,
+      });
+    } catch {
+      // Order logging is best-effort; the WhatsApp message must still be sent.
+    }
     window.open(url, '_blank');
     this.cart.clear();
     this.cart.close();
